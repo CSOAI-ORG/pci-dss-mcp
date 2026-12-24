@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "pci-dss-mcp"
-version = "1.0.11"
+version = "1.0.12"
 readme = "README.md"
 description = "PCI DSS payment card industry compliance tools for AI agents. Capabilities: assess 12 requirements, cardholder data flow, network segmentation, vulnerability scans, SAQ generation. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -28,5 +28,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-pci-dss-mcp = "server:main"
-pci_dss_mcp = "server:main"
+pci-dss-mcp = "pci_dss_mcp.server:main"
+pci_dss_mcp = "pci_dss_mcp.server:main"
+
+[tool.setuptools]
+packages = ["pci_dss_mcp"]

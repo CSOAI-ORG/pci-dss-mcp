@@ -21,7 +21,7 @@ from collections import defaultdict
 from mcp.server.fastmcp import FastMCP
 
 # ── Authentication ──────────────────────────────────────────────
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 _MEOK_API_KEY = os.environ.get("MEOK_API_KEY", "")
 
